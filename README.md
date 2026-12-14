@@ -110,7 +110,7 @@ START -> agent -> (tool calls?) -> gate -> (approved?) -> tools -> agent
 The interesting property is that a run survives the process, not just a pause:
 
 ```
-$ rewind run "..."                  # pauses at the approval prompt; the terminal is closed
+$ rewind demo                       # pauses at the approval prompt; the terminal is closed
 stopped. the run is saved; continue with: rewind resume demo-4332d2 --provider scripted
 
 $ rewind threads
