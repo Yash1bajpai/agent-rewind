@@ -142,6 +142,6 @@ Six tests, all offline: the graph runs against a scripted chat model, so there i
 
 ## Background
 
-Built while working through LangChain Academy's *Introduction to LangGraph*. The point was to write the loop by hand - nodes, conditional edges, `interrupt`, a real checkpointer - rather than copy `create_react_agent`, so every part of it can be explained and changed.
+Built on LangGraph, after completing LangChain Academy's *Introduction to LangChain*. The point was to write the loop by hand - nodes, conditional edges, `interrupt`, a real checkpointer - rather than copy `create_react_agent`, so every part of it can be explained and changed.
 
 MIT licensed.
